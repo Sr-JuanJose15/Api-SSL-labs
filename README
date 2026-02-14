@@ -1,0 +1,21 @@
+SSLlabs API
+
+Este es un programa de consola con el fin de comprobar la seguridad tls de un dominio determinado.
+Utilizando la API de SSLlabs, se puede obtener información sobre el estado de seguridad de un dominio, incluyendo su calificación TLS(A+, B, F, etc.), su progreso y su estado.
+
+Características:
+- Analisiss en tiempo real
+- Reporte de endpoints (IPs, Status, Grado etc) 
+- Reporte de certificados
+- Monitoreo de progreso
+- Metodo Polling
+
+Requisitos:
+- Go (Version 1.16 o superior)
+- Conexion a internet
+
+Uso:
+- lo primero es quitar el .txt del archivo main.go (de forma que pase de "main.go.txt" a "main.go")
+- Ingresa el dominio que deseas analizar (ej. google.com)
+- Se mostrara el estado de analisis y el reporte de endpoints
+
